@@ -1,0 +1,14 @@
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\bin\Debug\net9.0\bf.exe
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\bin\Debug\net9.0\bf.deps.json
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\bin\Debug\net9.0\bf.runtimeconfig.json
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\bin\Debug\net9.0\bf.dll
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\bin\Debug\net9.0\bf.pdb
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\BrainFuck.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\BrainFuck.AssemblyInfoInputs.cache
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\BrainFuck.AssemblyInfo.cs
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\BrainFuck.csproj.CoreCompileInputs.cache
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\bf.dll
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\refint\bf.dll
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\bf.pdb
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\BrainFuck.genruntimeconfig.cache
+C:\Users\user1\Downloads\top01.shifi-s-main\top01.shifi-s-main\C#\BrainFuck\BrainFuck\obj\Debug\net9.0\ref\bf.dll

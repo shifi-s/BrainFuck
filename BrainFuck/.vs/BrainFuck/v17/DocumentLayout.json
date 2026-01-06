@@ -1,0 +1,516 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\parser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\parser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\codereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\codereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\codechecker.bf||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\codechecker.bf||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\code.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\code.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\bracketsmatching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\bracketsmatching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\outputcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\outputcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\moverightcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\moverightcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\inputcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\inputcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\incrementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\incrementcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\ifopencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\ifopencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\ifclosecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\ifclosecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\endloopcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\endloopcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\elsecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\elsecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\decrementcomand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\decrementcomand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\debugginterpretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\debugginterpretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\interpretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\interpretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\iinterpretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\iinterpretor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\memory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\memory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\debuggerconsole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\debuggerconsole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\powcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\powcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\startloopcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\startloopcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\commands\\moveleftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\commands\\moveleftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\brainfuck.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\brainfuck.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|c:\\users\\user1\\downloads\\top01.shifi-s-main\\top01.shifi-s-main\\c#\\brainfuck\\brainfuck\\brainfuck.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{3FCD16FB-B37B-4F93-AF25-6DCDFC7D45A9}|BrainFuck\\BrainFuck.csproj|solutionrelative:brainfuck\\brainfuck.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OutputCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\OutputCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\OutputCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\OutputCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\OutputCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:30:27.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BracketsMatching.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\BracketsMatching.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\BracketsMatching.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\BracketsMatching.cs",
+              "RelativeToolTip": "BrainFuck\\BracketsMatching.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:22:33.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Code.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Code.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Code.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Code.cs",
+              "RelativeToolTip": "BrainFuck\\Code.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T16:55:47.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "codeChecker.bf",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\codeChecker.bf",
+              "RelativeDocumentMoniker": "BrainFuck\\codeChecker.bf",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\codeChecker.bf",
+              "RelativeToolTip": "BrainFuck\\codeChecker.bf",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-06T22:01:54.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CodeReader.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\CodeReader.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\CodeReader.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\CodeReader.cs",
+              "RelativeToolTip": "BrainFuck\\CodeReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:10:38.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Validation.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Validation.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Validation.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Validation.cs",
+              "RelativeToolTip": "BrainFuck\\Validation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T16:12:09.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Program.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Program.cs",
+              "RelativeToolTip": "BrainFuck\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:09:05.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Parser.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Parser.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Parser.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Parser.cs",
+              "RelativeToolTip": "BrainFuck\\Parser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T16:52:45.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MoveRightCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\MoveRightCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\MoveRightCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\MoveRightCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\MoveRightCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:24:33.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InputCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\InputCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\InputCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\InputCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\InputCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:31:41.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IncrementCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\IncrementCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\IncrementCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\IncrementCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\IncrementCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:22:57.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IfOpenCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\IfOpenCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\IfOpenCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\IfOpenCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\IfOpenCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T17:17:05.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IfCloseCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\IfCloseCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\IfCloseCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\IfCloseCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\IfCloseCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T17:33:13.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EndLoopCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\EndLoopCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\EndLoopCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\EndLoopCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\EndLoopCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T17:36:03.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ElseCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\ElseCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\ElseCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\ElseCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\ElseCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T17:20:14.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DecrementComand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\DecrementComand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\DecrementComand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\DecrementComand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\DecrementComand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:21:37.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DebuggInterpretor.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\DebuggInterpretor.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\DebuggInterpretor.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\DebuggInterpretor.cs",
+              "RelativeToolTip": "BrainFuck\\DebuggInterpretor.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:44:35.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Interpretor.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Interpretor.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Interpretor.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Interpretor.cs",
+              "RelativeToolTip": "BrainFuck\\Interpretor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:05:58.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Memory.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Memory.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Memory.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Memory.cs",
+              "RelativeToolTip": "BrainFuck\\Memory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:33:25.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DebuggerConsole.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\DebuggerConsole.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\DebuggerConsole.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\DebuggerConsole.cs",
+              "RelativeToolTip": "BrainFuck\\DebuggerConsole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:17:11.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Context.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Context.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Context.cs",
+              "RelativeToolTip": "BrainFuck\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:28:06.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\ICommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\ICommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\ICommand.cs",
+              "RelativeToolTip": "BrainFuck\\ICommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:20:01.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IInterpretor.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\IInterpretor.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\IInterpretor.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\IInterpretor.cs",
+              "RelativeToolTip": "BrainFuck\\IInterpretor.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T11:27:49.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PowCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\PowCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\PowCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\PowCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\PowCommand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:10:07.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Manager.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Manager.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Manager.cs",
+              "RelativeToolTip": "BrainFuck\\Manager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:39:38.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StartLoopCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\StartLoopCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\StartLoopCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\StartLoopCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\StartLoopCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:27:08.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MoveLeftCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\MoveLeftCommand.cs",
+              "RelativeDocumentMoniker": "BrainFuck\\Commands\\MoveLeftCommand.cs",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Commands\\MoveLeftCommand.cs",
+              "RelativeToolTip": "BrainFuck\\Commands\\MoveLeftCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T15:23:31.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BrainFuck\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BrainFuck\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T19:00:34.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BrainFuck.csproj",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\BrainFuck.csproj",
+              "RelativeDocumentMoniker": "BrainFuck\\BrainFuck.csproj",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\BrainFuck.csproj",
+              "RelativeToolTip": "BrainFuck\\BrainFuck.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-31T15:18:52.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BrainFuck",
+              "DocumentMoniker": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\BrainFuck.csproj",
+              "RelativeDocumentMoniker": "BrainFuck\\BrainFuck.csproj",
+              "ToolTip": "C:\\Users\\user1\\Downloads\\top01.shifi-s-main\\top01.shifi-s-main\\C#\\BrainFuck\\BrainFuck\\BrainFuck.csproj",
+              "RelativeToolTip": "BrainFuck\\BrainFuck.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-07T19:04:05.075Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
